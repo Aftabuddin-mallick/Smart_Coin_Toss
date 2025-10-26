@@ -1,0 +1,117 @@
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  color: white;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.coin {
+  width: 120px;
+  height: 120px;
+  position: relative;
+  perspective: 1000px;
+}
+
+.coin-inner {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  transform-style: preserve-3d;
+  transition: transform 1s ease-in-out;
+}
+
+.coin-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  backface-visibility: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.head {
+  background: gold;
+  color: black;
+}
+
+.tail {
+  background: silver;
+  color: black;
+  transform: rotateY(180deg);
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  min-height: 2rem;
+}
+
+button {
+  margin-top: 25px;
+  padding: 10px 25px;
+  background: #00c9a7;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #00a085;
+}
+
+footer {
+  position: fixed;
+  bottom: 15px;
+  right: 20px;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.switch input {
+  display: none;
+}
+
+.switch label {
+  margin-left: 6px;
+  font-size: 0.9rem;
+}
+
+@keyframes flip {
+  0% {
+    transform: rotateY(0);
+  }
+  50% {
+    transform: rotateY(720deg);
+  }
+  100% {
+    transform: rotateY(1080deg);
+  }
+}
